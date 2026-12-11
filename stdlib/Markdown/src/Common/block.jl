@@ -312,7 +312,6 @@ List(xs...) = List(vcat(xs...))
 
 isordered(list::List) = list.ordered >= 0
 
-const BULLETS = r"^ {0,3}(\*|\+|-)( |$)"
 const NUM_OR_BULLETS = r"^ {0,3}(\*|\+|-|([0-9]{1,9})(\.|\)))( |$)"
 
 @breaking true ->
