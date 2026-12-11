@@ -51,6 +51,10 @@ were selected by the user.
   - `selected=[]`: pre-selected items. `i ∈ selected` means that `options[i]` is preselected.
 
 Any additional keyword arguments will be passed to [`TerminalMenus.MultiSelectConfig`](@ref).
+For example, `MultiSelectMenu(options; charset=:ascii)` selects the ASCII
+character set for the menu. The `charset` keyword and other configuration
+options are part of the current interface; omitting them uses the legacy
+global configuration.
 
 !!! compat "Julia 1.6"
     The `selected` argument requires Julia 1.6 or later.

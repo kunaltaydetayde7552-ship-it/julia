@@ -46,6 +46,10 @@ user.
   - `keybindings::Vector{Char}=Char[]`: Shortcuts to pick corresponding entry from `options`
 
 Any additional keyword arguments will be passed to [`TerminalMenus.Config`](@ref).
+For example, `RadioMenu(options; charset=:ascii)` selects the ASCII character
+set for the menu. The `charset` keyword and other configuration options are
+part of the current interface; omitting them uses the legacy global
+configuration.
 
 !!! compat "Julia 1.8"
     The `keybindings` argument requires Julia 1.8 or later.
